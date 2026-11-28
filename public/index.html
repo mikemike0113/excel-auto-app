@@ -1,0 +1,79 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>かんたんExcel自動生成ツール</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      max-width: 520px;
+      margin: 40px auto;
+      padding: 0 16px;
+      background: #f7f9fc;
+      color: #222;
+    }
+    .card {
+      background: #fff;
+      padding: 24px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    }
+    h1 {
+      font-size: 1.3rem;
+      margin-top: 0;
+    }
+    label {
+      display: block;
+      margin-top: 14px;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+    input {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 10px;
+      margin-top: 6px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      font-size: 1rem;
+      font-weight: bold;
+      background: #2563eb;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1d4ed8;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>かんたんExcel自動生成ツール</h1>
+    <p>入力した内容をもとに、サーバー側でExcel（.xlsx）を自動作成してダウンロードします。</p>
+    <form action="/generate" method="POST">
+      <label for="title">シートのタイトル</label>
+      <input id="title" name="title" type="text" value="作業メモ一覧" required />
+
+      <label for="itemName">項目名</label>
+      <input id="itemName" name="itemName" type="text" placeholder="例：仕込みチェック" required />
+
+      <label for="quantity">数量</label>
+      <input id="quantity" name="quantity" type="number" value="1" min="1" required />
+
+      <label for="note">メモ</label>
+      <input id="note" name="note" type="text" placeholder="例：午前に完了" />
+
+      <button type="submit">Excelファイルを自動生成</button>
+    </form>
+  </div>
+</body>
+</html>

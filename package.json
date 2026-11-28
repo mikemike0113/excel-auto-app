@@ -1,0 +1,13 @@
+﻿{
+  "name": "excel-auto-app",
+  "version": "1.0.0",
+  "description": "Web入力からExcelファイルを自動生成するサーバーサイドアプリ",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2"
+  }
+}
